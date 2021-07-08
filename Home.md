@@ -46,7 +46,7 @@ The method returns the tree that was built.
 ### [2. Draw the tree](#2-draw-the-tree)
 
 ```javascript
-draw('#container', tree.tree)
+draw('#container', graph.tree)
 ```
 
 This method draws the tree that was previous built. Receives the place to draw the tree (container) and the tree (graph.tree).
