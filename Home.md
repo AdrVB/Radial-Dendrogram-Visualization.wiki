@@ -33,11 +33,11 @@ This method receives a JSON object. This objet contains the phylogenetic tree an
 
 Example of the JSON object:
 
-```JSON
+```json
 {
-    links: 
+    "links": 
     [
-        { source: 'node_A', target: 'node_B', value: 1.625 }
+        { "source": "node_A", "target": "node_B", "value": 1.625 }
     ]
 }
 ```
@@ -117,9 +117,9 @@ applyFilter(filter)
 Applies the filter to the tree. A filter is a object with the following fields:
 ```JSON
 {
-    name: 'The filter name',
-    line: The lines containg the profiles ids,
-    column: The columns to filter by
+    "name": "The filter name",
+    "line": "The lines containg the profiles ids",
+    "column": "The columns to filter by"
 }
 ```
 
