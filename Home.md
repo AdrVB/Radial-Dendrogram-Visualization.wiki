@@ -22,7 +22,7 @@ To view the radial or dendrogram, first, you need to build the tree, by passing 
 ### [1. Build the tree](#1-build-the-tree)
 
 ```javascript
-const tree = build(data)
+const graph = build(data)
 ```
 
 This method receives a JSON object. This objet contains the phylogenetic tree and needs to have at least the field `links`. This field is an array with the tree links. Each link needs to have a `source`, a `target` and a `value` field.
@@ -46,10 +46,10 @@ The method returns the tree that was built.
 ### [2. Draw the tree](#2-draw-the-tree)
 
 ```javascript
-draw('#container', tree.root)
+draw('#container', tree.tree)
 ```
 
-This method draws the tree that was previous built. Receives the place to draw the tree (container) and the root of the tree (tree.root).
+This method draws the tree that was previous built. Receives the place to draw the tree (container) and the tree (graph.tree).
 
 ## [**Tree Labels**](#tree-labels)
 The tree can have labels on the nodes and links. The nodes are divided in two types leaf nodes and parent nodes. The labels on the leaf nodes are draw by default. The other labels can be added with the following methods. It is also possible to change the labels size.
