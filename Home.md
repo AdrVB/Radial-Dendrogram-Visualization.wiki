@@ -159,7 +159,7 @@ verticalRescale(increment)
 Rescales the tree vertically, according to the appllied scale. The parameter increment indicates if the rescale is to increment or to decrement.
 
 ## [**Radial only**](#radial-only)
-```
+```javascript
 addSpread()
 ```
 Separates the nodes and links, by appling a spread function to the radial algorithm. Increases the algorithm time to O(v^2), where v is the number of nodes.
