@@ -105,7 +105,7 @@ changeNodeSize(value)
 
 ### [Change link size](#change-link-size)
 
-```
+```javascript
 changeLinkSize(value)
 ```
 
