@@ -14,7 +14,7 @@ This modules draw radial and dendrogram visualizations from a JSON object, conta
 + [Change labels size](#change-labels-size)
 + [Integration of complementary data (year, location, sex, etc)](#tree-filters)
 + [Rescale the tree](#rescale-tree)
-+ Save the current study (in a JSON file)
++ [Save the current study (in a JSON file)](#save-study)
 
 ## [**Construct the tree**](#construct-the-tree)
 To view the radial or dendrogram, first, you need to build the tree, by passing the JSON data. Then you can draw it where you want. Each of these steps is a method as specified below:
@@ -163,6 +163,17 @@ Rescales the tree vertically, according to the appllied scale. The parameter inc
 addSpread()
 ```
 Separates the nodes and links, by appling a spread function to the radial algorithm. Increases the algorithm time to O(v^2), where v is the number of nodes.
+
+## [**Save study**](#save-stuady)
+```javascript
+const json = save()
+```
+Saves the current study in a JSON object.
+
+```javascript
+load('#container', json)
+```
+Loads the saved study from a json object. The json object is the return of the `save` function.
 
 ## Other functions
 ### [Get nodes names](#get-nodes-names)
