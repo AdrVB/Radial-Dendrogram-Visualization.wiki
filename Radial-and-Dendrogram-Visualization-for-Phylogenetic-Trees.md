@@ -1,6 +1,3 @@
-
-## Radial and Dendrogram Visualization for Phylogenetic Trees
-
 Each visualization is a module. For the **Radial visualization** see the file [**radial**](https://github.com/AdrVB/Radial-Dendrogram-Visualization/blob/main/App/server/public/visualization/radial.js) and for the **Dendrogram Visualization** see the file [**dendrogram**](https://github.com/AdrVB/Radial-Dendrogram-Visualization/blob/main/App/server/public/visualization/dendrogram.js). Each one of these modules have the same methods to build, draw and manipulate the tree. However, some methods are specific of one of the visualizations.  
 
 This modules draw radial and dendrogram visualizations from a JSON object, containing a phylogenetic tree.
