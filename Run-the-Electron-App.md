@@ -7,7 +7,7 @@ The data processing and parsing can be done in server or client side.
 Open the setup file and follow the instructions to install the app in your computer.
 
 ## Generate installation files
-To generate new .exe files, run the command `npm build` in the app's folder.
+To generate new .exe files, run the command `npm run build` in the app's folder.
 
 ## Test files
 The application receives tree types of input files:
