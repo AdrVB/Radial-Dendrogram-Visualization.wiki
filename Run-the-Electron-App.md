@@ -1,4 +1,4 @@
-## 1. Download the executable according to the OS you are running
+## 1. Download the executable according to the OS you are running.
 For Windows download the .exe and Linux download the .AppImage. All files can be found in the Releases tab [here](https://github.com/AdrVB/Radial-Dendrogram-Visualization/releases).
 
 To generate the executable for MacOS follow the build instructions found [here](https://github.com/AdrVB/Radial-Dendrogram-Visualization/wiki/Run-the-Electron-App#generate-installation-files).
