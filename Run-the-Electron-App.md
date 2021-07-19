@@ -19,7 +19,7 @@ The application receives tree types of input files:
 + Profiles file (.tab)
 + Isolates file (.tab)
 
-Use the test files present in the folder [test files](https://github.com/AdrVB/Radial-Dendrogram-Visualization/tree/main/test%20files).
+Use the test files present in the folder [test files](https://github.com/AdrVB/Radial-Dendrogram-Visualization/tree/main/App/server/lib/service/test_files).
 
 ## Example Videos
 [Playlist with tutorial of how to use the app](https://youtube.com/playlist?list=PLSZMwhUOJwPXGFFd7k0HWOL-mA2X_6gxp)
