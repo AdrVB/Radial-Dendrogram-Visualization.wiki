@@ -68,7 +68,7 @@ changeLabelsSize(value)
 The value is the new size for the labels. When this method is called, all labels (nodes and links) are affected.
 
 ## [**Colapse and expand**](#colapse-and-expand)
-By default, a listener is added to all nodes, that when they are clicked, that node is collapsed. When a node is colapsed, all of the children of that node are removed. When the node is clicked again, the children are draw at the same positions.
+By default, a listener is added to all nodes, that when they are clicked, that node is collapsed. When a node is colapsed, all of the children of that node are removed. When the node is clicked again, the children are drawn at the same positions.
 
 ## [**Tree Style**](#tree-style)
 It is possible to change the color of the nodes and the thickness of the links.
@@ -115,7 +115,7 @@ Applies the filter to the tree. A filter is a object with the following fields:
 ```JSON
 {
     "name": "The filter name",
-    "line": "The lines containg the profiles ids",
+    "line": "The lines containing the profiles ids",
     "column": "The columns to filter by"
 }
 ```
