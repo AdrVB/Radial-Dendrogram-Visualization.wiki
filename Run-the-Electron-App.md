@@ -1,8 +1,8 @@
 ## How to run the app:
 ### 1. Download the executable according to the OS you are running.
-For Windows download the .exe and Linux download the .AppImage. All files can be found in the Releases tab [here](https://github.com/AdrVB/Radial-Dendrogram-Visualization/releases).
+For Windows download the .exe. All files can be found in the Releases tab [here](https://github.com/AdrVB/Radial-Dendrogram-Visualization/releases/latest).
 
-To generate the executable for MacOS follow the build instructions found [here](https://github.com/AdrVB/Radial-Dendrogram-Visualization/wiki/Run-the-Electron-App#generate-installation-files).
+To generate the executable for MacOS and Linux follow the build instructions found [here](https://github.com/AdrVB/Radial-Dendrogram-Visualization/wiki/Run-the-Electron-App#generate-installation-files).
 
 The data processing and parsing can be done in server or client side.
 - To run the app with the data processing executing in the server side download the file that ends with -client.
